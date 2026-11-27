@@ -71,6 +71,7 @@ router ospf 1
  passive-interface G0/1.10
  passive-interface G0/1.20
  default-information originate
+```
 
 ### EDGE-RTR (NAT/PAT Edge Configuration)
 *Note: The full configuration file for the edge router was not included in the provided PDF, but the design utilizes the following NAT/PAT logic as per the project documentation:*
